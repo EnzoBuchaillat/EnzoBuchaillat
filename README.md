@@ -1,76 +1,62 @@
-<img alt="Enzo Buchaillat, développeur en BUT Informatique" src="https://capsule-render.vercel.app/api?type=waving&height=210&section=header&color=0:0d1117,55:005f6b,100:00C8DC&text=Enzo%20Buchaillat&fontColor=ffffff&fontSize=48&fontAlignY=36&animation=fadeIn&desc=D%C3%A9veloppeur%20%C2%B7%20BUT%20Informatique&descSize=18&descAlignY=58" width="100%" />
+# Enzo Buchaillat
 
-<p align="center">
-  <b>Étudiant en 2<sup>e</sup> année de BUT Informatique à Caen</b> · Java, web et bases de données<br />
-  Je cherche un <b>stage à partir d'avril 2027</b>, à Caen ou dans les environs.
-</p>
+**Développeur orienté sécurité** · Étudiant en 2<sup>e</sup> année de BUT Informatique à Caen
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/enzo-buchaillat-9472513a1/"><img alt="LinkedIn" src="./assets/buttons/linkedin.svg" height="40" /></a>
-  <a href="mailto:buchaillatenzo@gmail.com"><img alt="E-mail" src="./assets/buttons/email.svg" height="40" /></a>
-  <a href="https://tryhackme.com/p/ORZEX"><img alt="TryHackMe" src="./assets/buttons/tryhackme.svg" height="40" /></a>
-</p>
+Je cherche un **stage à partir d'avril 2027**, à Caen ou dans les environs.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enzo-buchaillat-9472513a1/)
+[![E-mail](https://img.shields.io/badge/E--mail-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:buchaillatenzo@gmail.com)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-ORZEX-212C42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/ORZEX)
+
+---
 
 ## À propos
 
-Je fais surtout du **développement** : Java, C, web et bases de données en cours, et des projets perso pour aller plus loin que ce qu'on voit en classe.
+Je suis développeur, et je veux savoir **sécuriser ce que je code**.
 
-À côté, la **cybersécurité** m'intéresse beaucoup : comprendre comment on attaque un système et comment on le protège. Je m'y forme sur [TryHackMe](https://tryhackme.com/p/ORZEX).
+Pour ça, j'apprends aussi le côté attaque : comprendre comment on exploite une faille, c'est le meilleur moyen de savoir l'éviter. Je me forme sur TryHackMe et je code mes propres outils pour comprendre ce qu'il y a sous le capot.
+
+Objectif : la **sécurité applicative** et le **pentest**.
+
+## Projet à la une : [Port Scanner](https://github.com/EnzoBuchaillat/port-scanner)
+
+Un scanner de ports TCP en Java, codé de zéro pour comprendre comment fonctionne un scan réseau.
+
+- Classe chaque port **ouvert**, **fermé** ou **filtré** (pare-feu) selon la réponse TCP
+- Identifie le service probable des ports ouverts (SSH, HTTP, HTTPS, DNS…)
+- Scan rapide (ports 1 à 1023) ou complet (1 à 65 535), avec un bilan
+- Prochaine étape : le multithreading, pour scanner en parallèle
 
 ## Projets
 
-### Projets perso
+### Sécurité
 
-| Projet | Ce que ça fait | Technos |
+| Projet | Description | Technos |
 | --- | --- | --- |
-| **[MacTidy](https://github.com/EnzoBuchaillat/MacTidy)** *(en cours)* | Repère les fichiers lourds et inutilisés depuis longtemps pour faire le tri sur son Mac | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
-| **[Enquete](https://github.com/EnzoBuchaillat/Enquete)** *(en cours)* | Un petit jeu d'enquête en console, pour apprendre le C# : on explore un manoir et on interroge suspects et témoins | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square) |
-| **[Dropresell](https://dropresell.com)** | Une application web pour les vendeurs Vinted, construite avec l'aide de l'IA, de l'idée à la mise en ligne | ![Web](https://img.shields.io/badge/Web-00C8DC?style=flat-square) |
+| [Port Scanner](https://github.com/EnzoBuchaillat/port-scanner) | Scanne les ports TCP d'une machine et identifie les services exposés | Java |
+| [minichat](https://github.com/EnzoBuchaillat/minichat) | Chat en ligne protégé contre les injections SQL (requêtes préparées) et les failles XSS | PHP, MySQL |
 
-### Projets d'école
+### Développement
 
-| Projet | Ce que ça fait | Technos |
+| Projet | Description | Technos |
 | --- | --- | --- |
-| **[animeRequester](https://github.com/EnzoBuchaillat/animeRequester)** | Recherche d'animés via une API, réalisée en équipe de 3 · [démo](https://enzobuchaillat.github.io/animeRequester/) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white) |
-| **[minichat](https://github.com/EnzoBuchaillat/minichat)** | Un petit chat en ligne, avec requêtes préparées et protection contre les failles XSS | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| **[js-memory-game](https://github.com/EnzoBuchaillat/js-memory-game)** | Un jeu de Memory sans framework · [démo](https://enzobuchaillat.github.io/js-memory-game/) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| [MacTidy](https://github.com/EnzoBuchaillat/MacTidy) | Repère les fichiers lourds et inutilisés pour faire le tri sur un Mac *(en cours)* | Java |
+| [Enquete](https://github.com/EnzoBuchaillat/Enquete) | Jeu d'enquête en console, pour apprendre le C# *(en cours)* | C# |
+| [Dropresell](https://dropresell.com) | SaaS pour les vendeurs Vinted, de l'idée à la mise en ligne | Web |
+| [animeRequester](https://github.com/EnzoBuchaillat/animeRequester) | Recherche d'animés via une API, en équipe de 3 · [démo](https://enzobuchaillat.github.io/animeRequester/) | JavaScript, CSS |
 
-<sub>Mes travaux de cours sont aussi en ligne : [Coursework](https://github.com/EnzoBuchaillat/Coursework) (1<sup>re</sup> année, C, Java et SQL) et [CourseJS](https://github.com/EnzoBuchaillat/CourseJS) (HTML, CSS et JavaScript).</sub>
+Travaux de cours : [Coursework](https://github.com/EnzoBuchaillat/Coursework) (C, Java, SQL) · [CourseJS](https://github.com/EnzoBuchaillat/CourseJS) (HTML, CSS, JavaScript)
 
-## Domaines
+## Ce que j'apprends en sécurité
 
-| Domaine | Où j'en suis | Ce que je veux apprendre |
+| Domaine | Acquis | Prochaine étape |
 | --- | --- | --- |
-| **Java** | Vu en cours, et MacTidy en projet perso | Le développement back-end avec Spring |
-| **Web** | HTML, CSS et JavaScript natifs, appels d'API avec `fetch`, PHP avec sessions | Un framework front moderne |
-| **Bases de données** | SQL, Oracle, et MySQL avec PDO et requêtes préparées | Concevoir un schéma propre de bout en bout |
-| **C** | La programmation en C vue en cours | La mémoire, ce qui se passe sous le capot |
-| **Linux et réseau** | Bash, scripts, modèle OSI, TCP/IP, Packet Tracer | L'administration système |
-| **Cybersécurité** *(centre d'intérêt)* | Je m'y forme sur TryHackMe | Les failles web classiques (OWASP Top 10) et comment s'en protéger |
+| Linux | Permissions, processus, cron, services, SSH, élévation de privilèges via une tâche cron mal configurée | Durcir un serveur |
+| Réseau | Modèle OSI, TCP/IP, ports, DNS, HTTP, sockets en Java | Analyser du trafic avec Wireshark |
+| Sécurité web | Injections SQL et XSS, et leurs protections | OWASP Top 10 avec la Web Security Academy de PortSwigger |
+| Cryptographie | Chiffrement symétrique et asymétrique (RSA), hachage, signature numérique | L'appliquer dans mes projets |
+| DevSecOps | Git, Docker | Une pipeline CI qui analyse automatiquement la sécurité du code |
 
-## Compétences
+## Stack
 
-<p align="center">
-  <img alt="C, Java, JavaScript, HTML, CSS, MySQL" src="https://skillicons.dev/icons?i=c,java,js,html,css,mysql" height="48" />
-  <img alt="Oracle" src="./assets/oracle.svg" height="48" />
-  <img alt="Bash, Linux, Git, GitHub, VS Code, IntelliJ IDEA" src="https://skillicons.dev/icons?i=bash,linux,git,github,vscode,idea" height="48" />
-  <img alt="Cisco Packet Tracer" src="./assets/packet-tracer.svg" height="48" />
-</p>
-
-<p align="center"><sub>Des notions en</sub></p>
-
-<p align="center">
-  <img alt="PHP, C#, Docker" src="https://skillicons.dev/icons?i=php,cs,docker" height="48" />
-</p>
-
-## Activité
-
-<p align="center">
-  <img alt="Mon calendrier de contributions GitHub en 3D, avec la répartition de mes contributions et des langages" src="https://raw.githubusercontent.com/EnzoBuchaillat/EnzoBuchaillat/output/profile-3d.svg" width="100%" />
-</p>
-
-<p align="center">
-  Une question, un projet ou une opportunité ? Écris-moi par <a href="mailto:buchaillatenzo@gmail.com">e-mail</a> ou sur <a href="https://www.linkedin.com/in/enzo-buchaillat-9472513a1/">LinkedIn</a>.
-</p>
-
-<img alt="" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00C8DC,45:005f6b,100:0d1117" width="100%" />
+**Langages** : Java, C, C#, Python, PHP, JavaScript, SQL, Bash · **Outils** : Linux, Docker, Git, IntelliJ IDEA, Cisco Packet Tracer · **Bases de données** : MySQL, Oracle
