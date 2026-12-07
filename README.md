@@ -34,6 +34,7 @@ Un scanner de ports TCP en Java, codé de zéro pour comprendre comment fonction
 | Projet | Description | Technos |
 | --- | --- | --- |
 | [Port Scanner](https://github.com/EnzoBuchaillat/port-scanner) | Scanne les ports TCP d'une machine et identifie les services exposés | Java |
+| [Password Cracker](https://github.com/EnzoBuchaillat/password-cracker) | Casse une empreinte par attaque par dictionnaire, avec détection auto de l'algorithme (MD5/SHA-1/SHA-256/SHA-512) *(en cours)* | Python |
 | [minichat](https://github.com/EnzoBuchaillat/minichat) | Chat en ligne protégé contre les injections SQL (requêtes préparées) et les failles XSS | PHP, MySQL |
 
 ### Développement
