@@ -1,15 +1,15 @@
 # Enzo Buchaillat
 
-```bash
-┌──(enzo㉿sec)-[~]
-└─$ whoami
-Développeur orienté sécurité — étudiant en 2ᵉ année de BUT Informatique à Caen
-└─$ cat objectif.txt
-Développeur qui s'oriente DevSecOps : intégrer la sécurité directement dans le développement
-└─$ cat stage.txt
-Stage de BUT2 chez Elitt (Colombelles) à partir d'avril 2027
-└─$ cat recherche.txt
-Recherche une alternance en développement (et sécurité) pour la 3ᵉ année (rentrée 2027)
+```ansi
+[92m┌──(enzo㉿sec)-[~][0m
+[92m└─$ whoami[0m
+[96mDéveloppeur orienté sécurité — étudiant en 2ᵉ année de BUT Informatique à Caen[0m
+[92m└─$ cat objectif.txt[0m
+[96mDéveloppeur qui s'oriente DevSecOps : intégrer la sécurité directement dans le développement[0m
+[92m└─$ cat stage.txt[0m
+[96mStage de BUT2 chez Elitt (Colombelles) à partir d'avril 2027[0m
+[92m└─$ cat recherche.txt[0m
+[96mRecherche une alternance en développement (et sécurité) pour la 3ᵉ année (rentrée 2027)[0m
 ```
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enzo-buchaillat-9472513a1/)
